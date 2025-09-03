@@ -1,0 +1,25 @@
+{
+  "name": "azure-table-scan-test",
+  "version": "1.0.0",
+  "description": "Azure Table Storage scan speed test",
+  "scripts": {
+    "test:azure-result": "npx tsx scripts/measure-azure-table-query.ts",
+    "test:azure-noresult": "npx tsx scripts/measure-azure-table-noresult.ts",
+    "lint": "eslint scripts/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@azure/communication-email": "^1.0.0",
+    "@azure/data-tables": "^13.3.1",
+    "@azure/identity": "^4.11.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
