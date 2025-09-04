@@ -1,0 +1,78 @@
+{
+  "timestamp": "2025-09-04T13:05:15.520Z",
+  "table": "Activities",
+  "totalDays": 90,
+  "estimatedTotalRecords": 502560,
+  "measurements": [
+    {
+      "days": 1,
+      "estimatedRecords": 5584,
+      "scanTime": 229,
+      "msPerHundredK": 4101,
+      "scanRate": 24384
+    },
+    {
+      "days": 10,
+      "estimatedRecords": 55840,
+      "scanTime": 1464,
+      "msPerHundredK": 2622,
+      "scanRate": 38142
+    },
+    {
+      "days": 20,
+      "estimatedRecords": 111680,
+      "scanTime": 2311,
+      "msPerHundredK": 2069,
+      "scanRate": 48325
+    },
+    {
+      "days": 30,
+      "estimatedRecords": 167520,
+      "scanTime": 3027,
+      "msPerHundredK": 1807,
+      "scanRate": 55342
+    },
+    {
+      "days": 40,
+      "estimatedRecords": 223360,
+      "scanTime": 3766,
+      "msPerHundredK": 1686,
+      "scanRate": 59310
+    },
+    {
+      "days": 50,
+      "estimatedRecords": 279200,
+      "scanTime": 4280,
+      "msPerHundredK": 1533,
+      "scanRate": 65234
+    },
+    {
+      "days": 60,
+      "estimatedRecords": 335040,
+      "scanTime": 4705,
+      "msPerHundredK": 1404,
+      "scanRate": 71209
+    },
+    {
+      "days": 70,
+      "estimatedRecords": 390880,
+      "scanTime": 5957,
+      "msPerHundredK": 1524,
+      "scanRate": 65617
+    },
+    {
+      "days": 80,
+      "estimatedRecords": 446720,
+      "scanTime": 6987,
+      "msPerHundredK": 1564,
+      "scanRate": 63936
+    },
+    {
+      "days": 90,
+      "estimatedRecords": 502560,
+      "scanTime": 7663,
+      "msPerHundredK": 1525,
+      "scanRate": 65583
+    }
+  ]
+}
